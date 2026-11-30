@@ -57,7 +57,9 @@ dd if=usbarmory-mark-two-emmc-debian_trixie-base_image-20260904.raw of=/dev/SDZ 
 Then push the boot switch towards USB-C, for eMMC-boot ("towards usb-**C** for
 emm-**C**"), and power-cycle the Armory. It does seem to boot something up, and
 then the blue/white leds flicker a little (they are apparently configured to
-reflect CPU load average).
+reflect CPU load average). But I later learned that the flashing/flickering of
+all leds in this manner is rather a sign of wrong powering, than of anything
+working. See more further down.
 
 But, according to Andrej Rosano, the Debian image does not support this
 variant's LAN-interface. I'm guessing USB-ethernet is only supported on the
