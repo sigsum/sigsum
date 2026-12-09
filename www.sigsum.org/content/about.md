@@ -10,6 +10,24 @@ The project's history is tracked in a [separate document][].
 [separate document]:
 https://git.glasklar.is/sigsum/project/documentation/-/blob/main/history.md
 
+## Distinguished contributors
+
+People that actively contribute to the project and engage with each other are
+listed here.
+
+  - Daniel Lublin (quite)
+  - Elias Rudberg
+  - Eric Myhre (warpfork)
+  - Filippo Valsorda
+  - Florian Larysch (florolf)
+  - Fredrik Strömberg (kfreds)
+  - Grégoire Détrez
+  - Linus Nordberg (ln5)
+  - Rasmus Dahlberg (rgdd)
+  - Niels Möller
+  - Matthieu Daumas (tta)
+  - Martin Wijk (mw)
+
 ## Maintenance
 
 Maintenance and development of Sigsum is lead by [Glasklar Teknik AB][].
