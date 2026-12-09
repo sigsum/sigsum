@@ -1,4 +1,4 @@
-# Proposal on adding core contributors
+# Proposal on adding distinguished contributors
 
 ## Background
 
@@ -23,8 +23,8 @@ contributors, but to keep it simple and mostly just "list names on our website".
 
 ## Proposal
 
-Add a subsection on <https://www.sigsum.org/about> named "Core contributors".
-This subsection lists all the core contributors (one bullet per contributor).
+Add a subsection on <https://www.sigsum.org/about> named "Distinguished contributors".
+This subsection lists all the distinguished contributors (one bullet per contributor).
 
 Concrete suggestion:
 
@@ -39,17 +39,17 @@ listed here.
   - Name 3 (nickname)
 ```
 
-### Becoming a core contributor
+### Becoming a distinguished contributor
 
 Actively contribute to Sigsum, and actively engage with the existing core
 contributors.  "Actively" refers to the past 6-12 months (rule of thumb).
 
-After earning the respect of the existing core contributors, ask one of them to
+After earning the respect of the existing distinguished contributors, ask one of them to
 sponsor you by queueing up a decision to add you on a weekly Sigsum meeting.
 
 ### Responsibilities of being a core contributor
 
-Continue to contribute to the project and engage with other core contributors.
+Continue to contribute to the project and engage with other distinguished contributors.
 
 Use your good judgement to be a good ambassador of the project.
 
@@ -69,7 +69,7 @@ Similar to membership: queue this up for decision on a weekly meet.
 We could probably think of more things that could go into this proposal.  The
 goal for this proposal is to keep as much of those 'extras' out of scope.
 
-For now there is no intent to document this "core contributor" status further
+For now there is no intent to document this "distinguished contributor" status further
 than just adding the list of names on the Sigsum website.  The actual list of
 names is also intentionally left out of this proposal, to not block on that.  We
 expect that the list will be mainly be composed of Sigsum weekly regulars.
