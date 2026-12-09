@@ -29,7 +29,7 @@ This subsection lists all the distinguished contributors (one bullet per contrib
 Concrete suggestion:
 
 ```
-## Core contributors
+## Distinguished contributors
 
 People that actively contribute to the project and engage with each other are
 listed here.
@@ -41,23 +41,23 @@ listed here.
 
 ### Becoming a distinguished contributor
 
-Actively contribute to Sigsum, and actively engage with the existing core
+Actively contribute to Sigsum, and actively engage with the existing distinguished
 contributors.  "Actively" refers to the past 6-12 months (rule of thumb).
 
 After earning the respect of the existing distinguished contributors, ask one of them to
 sponsor you by queueing up a decision to add you on a weekly Sigsum meeting.
 
-### Responsibilities of being a core contributor
+### Responsibilities of being a distinguished contributor
 
 Continue to contribute to the project and engage with other distinguished contributors.
 
 Use your good judgement to be a good ambassador of the project.
 
-### Benefits of being a core contributor
+### Benefits of being a distinguished contributor
 
 Your name is listed on the Sigsum project's website.
 
-### Stop being a core contributor
+### Stop being a distinguished contributor
 
 Similar to membership: queue this up for decision on a weekly meet.
 
